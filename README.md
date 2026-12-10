@@ -1,5 +1,7 @@
 # Negative Resolution of Problem 29 (Dijkstra 2010; Hrušák–van Mill 2018)
 
+[![unsolved-science PR #4872](https://img.shields.io/badge/unsolved--science-PR%20%234872-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4872)
+
 ## Problem Statement
 
 From M. Hrušák and J. van Mill, *"Open problems on countable dense homogeneity"*, *Topology and its Applications* 241 (2018), 185–196 (Section 3.7, p. 193; originally posed by J. J. Dijkstra, *Rocky Mountain J. Math.* 40(5), 2010, 1505–1525):
