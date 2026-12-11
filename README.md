@@ -2,6 +2,7 @@
 
 [![unsolved-science PR #4872](https://img.shields.io/badge/unsolved--science-PR%20%234872-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4872)
 [![Verify Lean 4](https://github.com/sntntHb/hilbert-cube-not-lipschitz-cdh-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/hilbert-cube-not-lipschitz-cdh-lean4/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25075998.svg)](https://doi.org/10.5281/zenodo.25075998)
 
 ## Problem Statement
 
