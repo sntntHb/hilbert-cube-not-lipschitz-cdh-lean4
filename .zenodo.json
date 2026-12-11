@@ -1,0 +1,16 @@
+{
+  "title": "Negative Resolution of Problem 29 (Dijkstra 2010; Hrušák–van Mill 2018)",
+  "description": "Standalone Init-only Lean 4 formalization resolving Problem 29 of Hrusak & van Mill (2018) / Dijkstra (2010): the Hilbert cube is not Lipschitz-CDH in l1, l2, or l_inf (FORM-20296)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}

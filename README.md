@@ -1,6 +1,7 @@
 # Negative Resolution of Problem 29 (Dijkstra 2010; Hrušák–van Mill 2018)
 
 [![unsolved-science PR #4872](https://img.shields.io/badge/unsolved--science-PR%20%234872-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4872)
+[![Verify Lean 4](https://github.com/sntntHb/hilbert-cube-not-lipschitz-cdh-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/hilbert-cube-not-lipschitz-cdh-lean4/actions/workflows/verify.yml)
 
 ## Problem Statement
 

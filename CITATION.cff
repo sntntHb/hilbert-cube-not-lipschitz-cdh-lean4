@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Negative Resolution of Problem 29 (Dijkstra 2010; Hrušák–van Mill 2018)"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/hilbert-cube-not-lipschitz-cdh-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-11"
